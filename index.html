@@ -1,4 +1,10 @@
 <title>Zelenska Studio</title>
+<meta name="description" content="Professionel neglepleje i Lemvig. Privat hjemmestudio, én kunde ad gangen, steriliserede instrumenter og faste priser. Book online 24/7.">
+<meta property="og:title" content="Zelenska Studio — Neglepleje i Lemvig">
+<meta property="og:description" content="Privat hjemmestudio med professionel manicure, pedicure og fodpleje. Én kunde ad gangen, steriliserede instrumenter og faste priser. Book online.">
+<meta property="og:image" content="/_blob/4a94eb1a7294999f6a8cdb11a38c1ddc">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="da_DK">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap">
 
@@ -8,6 +14,7 @@
   --bg: #ffffff;
   --bg-alt: #faf7f3;
   --gold: #C9A96C;
+  --gold-text: #886C28;
   --gold-hover: #B39358;
   --gold-faint: #F0E8D8;
   --blush: #f5eded;
@@ -24,6 +31,7 @@
     --bg: #191416;
     --bg-alt: #211C1E;
     --gold: #D9BC88;
+    --gold-text: #D9BC88;
     --gold-hover: #E3CA9C;
     --gold-faint: #2C2520;
     --blush: #2A2025;
@@ -39,6 +47,7 @@
   --bg: #191416;
   --bg-alt: #211C1E;
   --gold: #D9BC88;
+  --gold-text: #D9BC88;
   --gold-hover: #E3CA9C;
   --gold-faint: #2C2520;
   --blush: #2A2025;
@@ -305,7 +314,7 @@ blockquote { margin: 0; }
   font-size: clamp(28px, 4vw, 34px);
   font-weight: 400;
   font-style: italic;
-  color: var(--gold);
+  color: var(--gold-text);
   line-height: 1.05;
   margin: 14px 0 0;
 }
@@ -347,49 +356,9 @@ blockquote { margin: 0; }
   border-radius: 6px;
   transition: border-color 0.15s, color 0.15s;
 }
-.instagram-cta:hover { border-color: var(--gold); color: var(--gold); }
+.instagram-cta:hover { border-color: var(--gold); color: var(--gold-text); }
 .instagram-cta:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 .instagram-cta svg { width: 20px; height: 20px; fill: currentColor; }
-
-/* ── Testimonials ── */
-.testimonials-section { padding-block: 64px; }
-.testimonials-list {
-  display: flex;
-  flex-direction: column;
-  gap: 40px;
-}
-.testimonial { max-width: 580px; }
-.testimonial-quote {
-  font-family: var(--font-display);
-  font-size: 19px;
-  font-style: italic;
-  font-weight: 400;
-  line-height: 1.5;
-  margin: 0 0 10px;
-  color: var(--ink);
-}
-.testimonial-mark {
-  display: block;
-  font-family: var(--font-display);
-  font-size: 52px;
-  line-height: 0.5;
-  color: var(--gold);
-  margin-bottom: 10px;
-  font-style: normal;
-  user-select: none;
-}
-.testimonial-author {
-  font-size: 14px;
-  font-weight: 500;
-  color: var(--mute);
-  margin: 0;
-}
-.testimonial-stars {
-  color: var(--gold);
-  font-size: 12px;
-  letter-spacing: 1px;
-  margin-left: 4px;
-}
 
 /* ── Booking ── */
 .booking-section {
@@ -508,6 +477,17 @@ blockquote { margin: 0; }
   border-left: 3px solid var(--gold);
   border-radius: 4px;
   background: var(--bg-alt);
+  text-decoration: none;
+  color: inherit;
+  transition: background 0.15s, border-color 0.15s;
+}
+.price-row:hover {
+  background: var(--gold-faint);
+  border-left-color: var(--gold-hover);
+}
+.price-row:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
 }
 .price-row-name {
   font-family: var(--font-display);
@@ -541,12 +521,12 @@ blockquote { margin: 0; }
   margin-top: 28px;
   font-size: 15px;
   font-weight: 500;
-  color: var(--gold);
+  color: var(--gold-text);
   text-decoration: none;
-  border-bottom: 1px solid var(--gold);
+  border-bottom: 1px solid var(--gold-text);
   transition: color 0.15s;
 }
-.price-book-link:hover { color: var(--gold-hover); }
+.price-book-link:hover { color: var(--gold); }
 .price-book-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 
 /* ── Aftercare ── */
@@ -610,11 +590,11 @@ blockquote { margin: 0; }
   width: 42px;
   height: 42px;
   border-radius: 50%;
-  border: 2px solid var(--gold);
+  border: 2px solid var(--gold-text);
   font-family: var(--font-display);
   font-size: 20px;
   font-weight: 600;
-  color: var(--gold);
+  color: var(--gold-text);
   margin-bottom: 14px;
 }
 .visit-step h3 {
@@ -666,7 +646,7 @@ blockquote { margin: 0; }
   font-family: var(--font-body);
   font-size: 22px;
   font-weight: 400;
-  color: var(--gold);
+  color: var(--gold-text);
   transition: transform 0.15s;
 }
 .faq-item[open] summary::after { content: "\2212"; }
@@ -678,6 +658,118 @@ blockquote { margin: 0; }
   line-height: 1.6;
   max-width: 560px;
 }
+
+/* ── Before & After ── */
+.ba-section { padding-block: 64px; }
+.ba-hero {
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 28px;
+}
+.ba-hero img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+}
+.ba-label {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--mute);
+  letter-spacing: 0.04em;
+}
+.ba-videos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+.ba-video {
+  border-radius: 10px;
+  overflow: hidden;
+  aspect-ratio: 9 / 16;
+  background: var(--bg-alt);
+  cursor: pointer;
+  position: relative;
+}
+.ba-video video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.ba-video::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,0.15);
+  transition: opacity 0.2s;
+  pointer-events: none;
+}
+.ba-video.playing::after { opacity: 0; }
+
+/* ── Studio ── */
+.studio-section {
+  background: var(--bg-alt);
+  padding-block: 64px;
+}
+.studio-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+.studio-card {
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+}
+.studio-card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s;
+}
+.studio-card:hover img { transform: scale(1.03); }
+.studio-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 32px 14px 12px;
+  background: linear-gradient(transparent, rgba(0,0,0,0.5));
+  color: #fff;
+  font-size: 13.5px;
+  font-weight: 500;
+}
+
+/* ── Floating phone ── */
+.float-phone {
+  position: fixed;
+  bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+  right: calc(24px + env(safe-area-inset-right, 0px));
+  z-index: 15;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--gold);
+  color: var(--cta-fg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.18);
+  transition: background 0.15s, transform 0.15s;
+}
+.float-phone:hover { background: var(--gold-hover); transform: scale(1.08); }
+.float-phone:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.float-phone svg { width: 24px; height: 24px; fill: currentColor; }
 
 /* ── Responsive ── */
 @media (max-width: 768px) {
@@ -691,7 +783,6 @@ blockquote { margin: 0; }
   .services-section,
   .about-section,
   .visit-section,
-  .testimonials-section,
   .faq-section { padding-block: 48px; }
   .visit-steps { grid-template-columns: repeat(2, 1fr); gap: 20px; }
   .aftercare-grid { grid-template-columns: 1fr; }
@@ -699,6 +790,9 @@ blockquote { margin: 0; }
   .price-row-dur { grid-column: 1; margin-top: -4px; }
   .price-row-kr { grid-column: 2; grid-row: 1; }
   .booking-section { padding-block: 56px; }
+  .ba-videos { grid-template-columns: repeat(2, 1fr); }
+  .ba-section,
+  .studio-section { padding-block: 48px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -723,13 +817,13 @@ blockquote { margin: 0; }
 <!-- Hero -->
 <section class="hero-section">
   <div class="container">
-    <h1 lang="da">Bange for snavsede redskaber, smertefulde neglebånd eller uventede tillæg?</h1>
-    <h1 lang="en">Afraid of dirty tools, painful cuticles, or surprise bills?</h1>
-    <h1 lang="uk">Боїтеся брудних інструментів, болючих кутикул чи несподіваних доплат?</h1>
-    <p class="hero-sub" lang="da">Op til 5 ugers holdbarhed med 3-trins steriliserede instrumenter, skånsom e-file neglebåndspleje og gennemskuelige faste priser.</p>
-    <p class="hero-sub" lang="en">Up to 5 weeks of chip-free wear with 3-stage sterilized instruments, gentle e-file cuticle care, and transparent flat-rate pricing.</p>
-    <p class="hero-sub" lang="uk">До 5 тижнів носіння з 3-етапною стерилізацією інструментів, делікатним апаратним доглядом за кутикулою та прозорими фіксованими цінами.</p>
-    <a class="cta" href="https://cal.com/zelenska-studio" target="_blank" rel="noopener">
+    <h1 lang="da">Negle og fodpleje ved Lemvig. Rolig tid, én kunde ad gangen.</h1>
+    <h1 lang="en">Nails and foot care near Lemvig. Unhurried time, one client at a time.</h1>
+    <h1 lang="uk">Манікюр і догляд за стопами біля Лемвіг. Спокійний час, один клієнт за раз.</h1>
+    <p class="hero-sub" lang="da">Privat hjemmestudio med steriliserede instrumenter, skånsom e-file teknik og faste priser. Op til 5 ugers holdbarhed.</p>
+    <p class="hero-sub" lang="en">Private home studio with sterilized instruments, gentle e-file technique and flat-rate pricing. Up to 5 weeks of wear.</p>
+    <p class="hero-sub" lang="uk">Приватна домашня студія зі стерилізованими інструментами, делікатною апаратною технікою та фіксованими цінами. До 5 тижнів носіння.</p>
+    <a class="cta" href="https://claude.ai/artifact/RHwBc5kHw8zLRT57wjbRCk" target="_blank" rel="noopener">
       <span lang="da">Book Din Tid</span>
       <span lang="en">Book Your Appointment</span>
       <span lang="uk">Записатися на прийом</span>
@@ -747,9 +841,9 @@ blockquote { margin: 0; }
         <h3 lang="da">3-Trins Sterilisering</h3>
         <h3 lang="en">3-Stage Sterilization</h3>
         <h3 lang="uk">3-Етапна Стерилізація</h3>
-        <p lang="da">Alle metalredskaber gennemgår kemisk desinfektion, ultralydskavitation og autoklavering, åbnet foran dig. File og buffere er 100% til engangsbrug.</p>
-        <p lang="en">Every metal instrument goes through chemical disinfection, ultrasonic cleaning, and autoclaving, opened in front of you. Files and buffers are 100% single-use.</p>
-        <p lang="uk">Кожен металевий інструмент проходить хімічну дезінфекцію, ультразвукове очищення та автоклавування — розпечатується при вас. Пилки та бафи 100% одноразові.</p>
+        <p lang="da">Alle metalredskaber gennemgår kemisk desinfektion, ultralydskavitation og tørsterilisering (MicroSTOP), åbnet foran dig. File og buffere er 100% til engangsbrug.</p>
+        <p lang="en">Every metal instrument goes through chemical disinfection, ultrasonic cleaning, and dry-heat sterilization (MicroSTOP), opened in front of you. Files and buffers are 100% single-use.</p>
+        <p lang="uk">Кожен металевий інструмент проходить хімічну дезінфекцію, ультразвукове очищення та сухожарову стерилізацію (MicroSTOP) — розпечатується при вас. Пилки та бафи 100% одноразові.</p>
       </div>
       <div class="trust-item">
         <h3 lang="da">Skånsom E-File Teknik</h3>
@@ -763,13 +857,67 @@ blockquote { margin: 0; }
         <h3 lang="da">Fast Pris, Ingen Overraskelser</h3>
         <h3 lang="en">Flat Pricing, No Surprises</h3>
         <h3 lang="uk">Фіксована Ціна, Без Сюрпризів</h3>
-        <p lang="da">Alle priser inkluderer forberedelse, neglebåndspleje og fjernelse af tidligere arbejde. Ingen tillæg ved kassen.</p>
-        <p lang="en">Every price includes prep, cuticle care, and removal of prior work. No add-ons at checkout.</p>
-        <p lang="uk">Усі ціни включають підготовку, обробку кутикули та зняття попередньої роботи. Жодних доплат на касі.</p>
+        <p lang="da">Alle priser inkluderer forberedelse, neglebåndspleje og fjernelse af mit eget arbejde. Gel fra en anden salon: +50 kr. Tilvalg som design vælges inden booking.</p>
+        <p lang="en">Every price includes prep, cuticle care, and removal of my prior work. Gel from another salon: +50 kr. Add-ons like design are chosen before booking.</p>
+        <p lang="uk">Усі ціни включають підготовку, обробку кутикули та зняття моєї попередньої роботи. Гель з іншого салону: +50 kr. Додаткові послуги обираються при записі.</p>
       </div>
     </div>
   </div>
 </section>
+
+<!-- About -->
+<section class="about-section" style="background: var(--bg);">
+  <div class="container">
+    <h2 class="section-heading" lang="da">Om Mig</h2>
+    <h2 class="section-heading" lang="en">About Me</h2>
+    <h2 class="section-heading" lang="uk">Про Мене</h2>
+    <div class="about-layout">
+      <div class="about-photo-block">
+        <img class="about-photo" src="/_blob/4a94eb1a7294999f6a8cdb11a38c1ddc" alt="Tetiana — Zelenska Studio" width="280" height="350">
+        <p class="about-name" lang="da">Tetiana</p>
+        <p class="about-name" lang="en">Tetiana</p>
+        <p class="about-name" lang="uk">Тетяна</p>
+        <span class="about-role" lang="da">Negletekniker &amp; Ejer</span>
+        <span class="about-role" lang="en">Nail Technician &amp; Owner</span>
+        <span class="about-role" lang="uk">Майстер манікюру та власниця</span>
+      </div>
+      <div class="about-text">
+        <p lang="da">Jeg hedder Tetiana, og jeg driver Zelenska Studio fra vores hjem i Nørre Nissum ved Lemvig. Det er et privat hjemmestudio, hvor jeg arbejder alene med én kunde ad gangen. Jeg taler dansk, engelsk og ukrainsk.</p>
+        <p lang="en">My name is Tetiana, and I run Zelenska Studio from our home in Nørre Nissum near Lemvig. It is a private home studio where I work alone with one client at a time. I speak Danish, English and Ukrainian.</p>
+        <p lang="uk">Мене звати Тетяна, і я веду Zelenska Studio з нашого дому в Нерре Ніссум біля Лемвіг. Це приватна домашня студія, де я працюю сама з одним клієнтом за раз. Я розмовляю данською, англійською та українською.</p>
+        <p lang="da">Hvert besøg er personligt: ingen skift mellem behandlere, ingen forhastet tid. Du taler direkte med den person, der udfører din behandling fra konsultation til efterpleje.</p>
+        <p lang="en">Every visit is personal: no handoffs between technicians, no rushed appointments. You speak directly with the person caring for your nails from consultation to aftercare.</p>
+        <p lang="uk">Кожен візит — особистий: без передачі іншим майстрам, без поспіху. Ви спілкуєтесь безпосередньо з тією людиною, яка доглядає за вашими нігтями від консультації до рекомендацій з догляду.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="gold-rule">
+
+<!-- Before & After -->
+<section class="ba-section">
+  <div class="container">
+    <h2 class="section-heading" lang="da">Resultater</h2>
+    <h2 class="section-heading" lang="en">Results</h2>
+    <h2 class="section-heading" lang="uk">Результати</h2>
+    <div class="ba-label">
+      <span lang="da">Før</span><span lang="en">Before</span><span lang="uk">До</span>
+      <span lang="da">Efter</span><span lang="en">After</span><span lang="uk">Після</span>
+    </div>
+    <div class="ba-hero">
+      <img src="/_blob/1790d1d43ebc66baa9c0e06201bb8578" alt="Before and after nail transformation — damaged nails to beautiful gel manicure" width="1080" height="540">
+    </div>
+    <div class="ba-videos">
+      <div class="ba-video"><video src="/_blob/34a871755c99971915db280f9fdf01b3" playsinline loop muted preload="metadata"></video></div>
+      <div class="ba-video"><video src="/_blob/a1c52f104fd2168342b0c16872264201" playsinline loop muted preload="metadata"></video></div>
+      <div class="ba-video"><video src="/_blob/6114febfc73c09d7b68875f95ad060b9" playsinline loop muted preload="metadata"></video></div>
+      <div class="ba-video"><video src="/_blob/fb0a906da9285fbe4cc72333e2e69ad2" playsinline loop muted preload="metadata"></video></div>
+    </div>
+  </div>
+</section>
+
+<hr class="gold-rule">
 
 <!-- Services -->
 <section class="services-section">
@@ -806,15 +954,15 @@ blockquote { margin: 0; }
       </div>
 
       <div class="service-card">
-        <h3 lang="da">Medicinsk Spa-pedicure</h3>
-        <h3 lang="en">Medical-Grade Spa Pedicure</h3>
-        <h3 lang="uk">Медичний Спа-Педикюр</h3>
-        <p class="service-pain" lang="da">Usikkerhed om hygiejne og bekymring over redskaber der ikke er ordentligt rengjorte.</p>
-        <p class="service-pain" lang="en">Uncertainty about hygiene and worry over instruments that may not be properly cleaned.</p>
-        <p class="service-pain" lang="uk">Невпевненість у гігієні та занепокоєння щодо інструментів, які можуть бути недостатньо чистими.</p>
-        <p class="service-result" lang="da">Sterile engangsredskaber, skånsom fjernelse af hård hud og 4–6 ugers velplejet resultat.</p>
-        <p class="service-result" lang="en">Sterile single-use instruments, gentle callus care, and 4–6 weeks of neat, comfortable results.</p>
-        <p class="service-result" lang="uk">Стерильні одноразові інструменти, делікатне видалення натоптишів та 4–6 тижнів доглянутого результату.</p>
+        <h3 lang="da">Professionel Spa-pedicure</h3>
+        <h3 lang="en">Professional Spa Pedicure</h3>
+        <h3 lang="uk">Професійний Спа-Педикюр</h3>
+        <p class="service-pain" lang="da">Hård hud, indgroede negle eller generelt ubehag i fødderne kan påvirke din hverdag.</p>
+        <p class="service-pain" lang="en">Hard skin, ingrown nails, or general foot discomfort can affect your everyday life.</p>
+        <p class="service-pain" lang="uk">Натоптиші, врослі нігті або загальний дискомфорт у стопах можуть впливати на ваше щоденне життя.</p>
+        <p class="service-result" lang="da">Skånsom fjernelse af hård hud, omhyggelig neglepleje og 4–6 ugers velplejet resultat.</p>
+        <p class="service-result" lang="en">Gentle callus removal, thorough nail care, and 4–6 weeks of neat, comfortable results.</p>
+        <p class="service-result" lang="uk">Делікатне видалення натоптишів, ретельний догляд за нігтями та 4–6 тижнів доглянутого результату.</p>
         <p class="service-meta">fra 300 kr. / 30–120 min</p>
       </div>
 
@@ -844,41 +992,41 @@ blockquote { margin: 0; }
     <!-- Manicure prices -->
     <div class="price-cat active" id="pm">
       <div class="price-rows">
-        <div class="price-row">
+        <a class="price-row" href="https://cal.com/zelenska-studio/klassisk-manicure" target="_blank" rel="noopener">
           <span class="price-row-name" lang="da">Klassisk manicure</span>
           <span class="price-row-name" lang="en">Classic manicure</span>
           <span class="price-row-name" lang="uk">Класичний манікюр</span>
           <span class="price-row-dur">30 min</span>
           <span class="price-row-kr">300 kr.</span>
-        </div>
-        <div class="price-row">
+        </a>
+        <a class="price-row" href="https://cal.com/zelenska-studio/kompleks-manicure-gel" target="_blank" rel="noopener">
           <span class="price-row-name" lang="da">Kompleks manicure med gel</span>
           <span class="price-row-name" lang="en">Complex manicure with gel polish</span>
           <span class="price-row-name" lang="uk">Комплексний манікюр з гель-лаком</span>
           <span class="price-row-dur">60 min</span>
           <span class="price-row-kr">350 kr.</span>
-        </div>
-        <div class="price-row">
+        </a>
+        <a class="price-row" href="https://cal.com/zelenska-studio/kompleks-manicure-styrkende-s" target="_blank" rel="noopener">
           <span class="price-row-name" lang="da">Kompleks manicure med styrkelse (S)</span>
           <span class="price-row-name" lang="en">Complex manicure with strengthening (S)</span>
           <span class="price-row-name" lang="uk">Комплексний манікюр зі зміцненням (S)</span>
           <span class="price-row-dur">120 min</span>
           <span class="price-row-kr">400 kr.</span>
-        </div>
-        <div class="price-row">
+        </a>
+        <a class="price-row" href="https://cal.com/zelenska-studio/kompleks-manicure-styrkende-m-l" target="_blank" rel="noopener">
           <span class="price-row-name" lang="da">Kompleks manicure med styrkelse (M, L)</span>
           <span class="price-row-name" lang="en">Complex manicure with strengthening (M, L)</span>
           <span class="price-row-name" lang="uk">Комплексний манікюр зі зміцненням (M, L)</span>
           <span class="price-row-dur">120 min</span>
           <span class="price-row-kr">450 kr.</span>
-        </div>
-        <div class="price-row">
+        </a>
+        <a class="price-row" href="https://cal.com/zelenska-studio/negleforlaengelse" target="_blank" rel="noopener">
           <span class="price-row-name" lang="da">Negleforlængelse</span>
           <span class="price-row-name" lang="en">Nail extension</span>
           <span class="price-row-name" lang="uk">Нарощування нігтів</span>
           <span class="price-row-dur">150 min</span>
           <span class="price-row-kr">fra 450 kr.</span>
-        </div>
+        </a>
       </div>
       <div class="price-addons">
         <b lang="da">Tilvalg (+50 kr.):</b>
@@ -893,86 +1041,86 @@ blockquote { margin: 0; }
     <!-- Pedicure prices -->
     <div class="price-cat" id="pp">
       <div class="price-rows">
-        <div class="price-row">
+        <a class="price-row" href="https://cal.com/zelenska-studio/fuld-pedicure-gel" target="_blank" rel="noopener">
           <span class="price-row-name" lang="da">Fuld pedicure med gel og fodpleje</span>
           <span class="price-row-name" lang="en">Full pedicure with gel polish &amp; foot care</span>
           <span class="price-row-name" lang="uk">Повний педикюр з гель-лаком та доглядом за стопами</span>
           <span class="price-row-dur">120 min</span>
           <span class="price-row-kr">450 kr.</span>
-        </div>
-        <div class="price-row">
+        </a>
+        <a class="price-row" href="https://cal.com/zelenska-studio/pedicure-fodpleje" target="_blank" rel="noopener">
           <span class="price-row-name" lang="da">Pedicure (tæer + fodpleje)</span>
           <span class="price-row-name" lang="en">Pedicure (toes + foot care)</span>
           <span class="price-row-name" lang="uk">Педикюр (пальці + догляд за стопами)</span>
           <span class="price-row-dur">60 min</span>
           <span class="price-row-kr">400 kr.</span>
-        </div>
-        <div class="price-row">
+        </a>
+        <a class="price-row" href="https://cal.com/zelenska-studio/pedicure-gel" target="_blank" rel="noopener">
           <span class="price-row-name" lang="da">Pedicure med gel</span>
           <span class="price-row-name" lang="en">Pedicure with gel polish</span>
           <span class="price-row-name" lang="uk">Педикюр з гель-лаком</span>
           <span class="price-row-dur">120 min</span>
           <span class="price-row-kr">400 kr.</span>
-        </div>
-        <div class="price-row">
+        </a>
+        <a class="price-row" href="https://cal.com/zelenska-studio/klassisk-pedicure" target="_blank" rel="noopener">
           <span class="price-row-name" lang="da">Klassisk pedicure (uden lak)</span>
           <span class="price-row-name" lang="en">Classic pedicure (no polish)</span>
           <span class="price-row-name" lang="uk">Класичний педикюр (без покриття)</span>
           <span class="price-row-dur">30 min</span>
           <span class="price-row-kr">300 kr.</span>
-        </div>
+        </a>
       </div>
     </div>
 
     <!-- Foot treatment prices -->
     <div class="price-cat" id="pf">
       <div class="price-rows">
-        <div class="price-row">
+        <a class="price-row" href="https://cal.com/zelenska-studio/fodpleje" target="_blank" rel="noopener">
           <span class="price-row-name" lang="da">Fodpleje</span>
           <span class="price-row-name" lang="en">Foot care treatment</span>
           <span class="price-row-name" lang="uk">Догляд за стопами</span>
           <span class="price-row-dur">30 min</span>
           <span class="price-row-kr">300 kr.</span>
-        </div>
-        <div class="price-row">
+        </a>
+        <a class="price-row" href="https://cal.com/zelenska-studio/indgroet-negl" target="_blank" rel="noopener">
           <span class="price-row-name" lang="da">Behandling af indgroet negl</span>
           <span class="price-row-name" lang="en">Ingrown toenail care</span>
           <span class="price-row-name" lang="uk">Лікування врослого нігтя</span>
           <span class="price-row-dur">60 min</span>
           <span class="price-row-kr">fra 200 kr.</span>
-        </div>
-        <div class="price-row">
+        </a>
+        <a class="price-row" href="https://cal.com/zelenska-studio/plantar-vorte" target="_blank" rel="noopener">
           <span class="price-row-name" lang="da">Behandling af vorte under foden</span>
           <span class="price-row-name" lang="en">Plantar wart care</span>
           <span class="price-row-name" lang="uk">Видалення підошовної бородавки</span>
           <span class="price-row-dur">30 min</span>
           <span class="price-row-kr">350 kr.</span>
-        </div>
-        <div class="price-row">
+        </a>
+        <a class="price-row" href="https://cal.com/zelenska-studio/haard-hud-fjernelse" target="_blank" rel="noopener">
           <span class="price-row-name" lang="da">Fjernelse af hård hud</span>
           <span class="price-row-name" lang="en">Core callus removal</span>
           <span class="price-row-name" lang="uk">Видалення натоптишів</span>
           <span class="price-row-dur">60 min</span>
           <span class="price-row-kr">350 kr.</span>
-        </div>
-        <div class="price-row">
+        </a>
+        <a class="price-row" href="https://cal.com/zelenska-studio/svampe-negl" target="_blank" rel="noopener">
           <span class="price-row-name" lang="da">Behandling af neglesvamp</span>
           <span class="price-row-name" lang="en">Fungal nail care</span>
           <span class="price-row-name" lang="uk">Лікування грибка нігтів</span>
           <span class="price-row-dur">60 min</span>
           <span class="price-row-kr">450 kr.</span>
-        </div>
-        <div class="price-row">
+        </a>
+        <a class="price-row" href="https://cal.com/zelenska-studio/onykolyse" target="_blank" rel="noopener">
           <span class="price-row-name" lang="da">Behandling af onykolyse</span>
           <span class="price-row-name" lang="en">Onycholysis care</span>
           <span class="price-row-name" lang="uk">Лікування оніхолізису</span>
           <span class="price-row-dur">60 min</span>
           <span class="price-row-kr">100 kr.</span>
-        </div>
+        </a>
       </div>
     </div>
 
-    <a class="price-book-link" href="https://cal.com/zelenska-studio" target="_blank" rel="noopener">
+    <a class="price-book-link" href="https://claude.ai/artifact/RHwBc5kHw8zLRT57wjbRCk" target="_blank" rel="noopener">
       <span lang="da">Book direkte med tid og dato &rarr;</span>
       <span lang="en">Book directly with date and time &rarr;</span>
       <span lang="uk">Записатися з вибором дати та часу &rarr;</span>
@@ -980,29 +1128,36 @@ blockquote { margin: 0; }
   </div>
 </section>
 
-<!-- About -->
-<section class="about-section">
+<!-- Studio -->
+<section class="studio-section">
   <div class="container">
-    <h2 class="section-heading" lang="da">Om Mig</h2>
-    <h2 class="section-heading" lang="en">About Me</h2>
-    <h2 class="section-heading" lang="uk">Про Мене</h2>
-    <div class="about-layout">
-      <div class="about-photo-block">
-        <img class="about-photo" src="/_blob/4a94eb1a7294999f6a8cdb11a38c1ddc" alt="Tetiana — Zelenska Studio" width="280" height="350">
-        <p class="about-name" lang="da">Tetiana</p>
-        <p class="about-name" lang="en">Tetiana</p>
-        <p class="about-name" lang="uk">Тетяна</p>
-        <span class="about-role" lang="da">Negletekniker &amp; Ejer</span>
-        <span class="about-role" lang="en">Nail Technician &amp; Owner</span>
-        <span class="about-role" lang="uk">Майстер манікюру та власниця</span>
+    <h2 class="section-heading" lang="da">Studiet</h2>
+    <h2 class="section-heading" lang="en">The Studio</h2>
+    <h2 class="section-heading" lang="uk">Студія</h2>
+    <div class="studio-grid">
+      <div class="studio-card">
+        <img src="/_blob/9537ef4b4a82f8ac70367c81d520f730" alt="Cozy waiting area with velvet chairs" width="720" height="1280">
+        <span class="studio-caption" lang="da">Siddeområde</span>
+        <span class="studio-caption" lang="en">Seating area</span>
+        <span class="studio-caption" lang="uk">Зона відпочинку</span>
       </div>
-      <div class="about-text">
-        <p lang="da">Jeg driver Zelenska Studio alene. Hvert besøg er personligt: en kunde ad gangen, ingen skift mellem behandlere, ingen forhastet tid. Du taler direkte med den person, der udfører din behandling fra konsultation til efterpleje.</p>
-        <p lang="en">I run Zelenska Studio on my own. Every visit is personal: one client at a time, no handoffs between technicians, no rushed appointments. You speak directly with the person caring for your nails from consultation to aftercare.</p>
-        <p lang="uk">Я веду Zelenska Studio самостійно. Кожен візит — особистий: один клієнт за раз, без передачі іншим майстрам, без поспіху. Ви спілкуєтесь безпосередньо з тією людиною, яка доглядає за вашими нігтями від консультації до рекомендацій з догляду.</p>
-        <p lang="da">Rolig tid i stolen, direkte kommunikation og fuld kontinuitet fra gang til gang.</p>
-        <p lang="en">Unhurried chair time, clear communication, and full continuity visit after visit.</p>
-        <p lang="uk">Спокійний час у кріслі, пряме спілкування та повна послідовність від візиту до візиту.</p>
+      <div class="studio-card">
+        <img src="/_blob/aa55fce98b43c28da58da04437f1e86a" alt="MicroSTOP sterilization station" width="720" height="1280">
+        <span class="studio-caption" lang="da">Sterilisering</span>
+        <span class="studio-caption" lang="en">Sterilization</span>
+        <span class="studio-caption" lang="uk">Стерилізація</span>
+      </div>
+      <div class="studio-card">
+        <img src="/_blob/070cd3b2fe8b12d0092468f7f15ec4df" alt="Pedicure recliner chair" width="720" height="1280">
+        <span class="studio-caption" lang="da">Pedicurestol</span>
+        <span class="studio-caption" lang="en">Pedicure chair</span>
+        <span class="studio-caption" lang="uk">Крісло для педикюру</span>
+      </div>
+      <div class="studio-card">
+        <img src="/_blob/ccc193ecee7795229ce0ae08b2392929" alt="Professional manicure workstation" width="720" height="1280">
+        <span class="studio-caption" lang="da">Manicurebord</span>
+        <span class="studio-caption" lang="en">Manicure station</span>
+        <span class="studio-caption" lang="uk">Манікюрний стіл</span>
       </div>
     </div>
   </div>
@@ -1027,9 +1182,9 @@ blockquote { margin: 0; }
         <h3 lang="da">Velkommen</h3>
         <h3 lang="en">Welcome</h3>
         <h3 lang="uk">Ласкаво просимо</h3>
-        <p lang="da">Ankom til en rolig, privat klinik. Én kunde ad gangen, ingen venteværelse.</p>
-        <p lang="en">Arrive at a calm, private studio. One client at a time, no waiting room.</p>
-        <p lang="uk">Прийдіть до спокійної, приватної студії. Один клієнт за раз, без черги.</p>
+        <p lang="da">Ankom til et privat hjemmestudio. Sæt dig til rette mens Tetiana gør klar.</p>
+        <p lang="en">Arrive at a private home studio. Settle in while Tetiana prepares your station.</p>
+        <p lang="uk">Прийдіть до приватної домашньої студії. Влаштуйтесь зручно, поки Тетяна підготує робоче місце.</p>
       </div>
       <div class="visit-step">
         <h3 lang="da">Steril åbning</h3>
@@ -1099,54 +1254,6 @@ blockquote { margin: 0; }
   </div>
 </section>
 
-<!-- Testimonials -->
-<section class="testimonials-section">
-  <div class="container">
-    <h2 class="section-heading" lang="da">Kundeanmeldelser</h2>
-    <h2 class="section-heading" lang="en">What Clients Say</h2>
-    <h2 class="section-heading" lang="uk">Відгуки Клієнтів</h2>
-    <div class="testimonials-list">
-
-      <div class="testimonial">
-        <blockquote class="testimonial-quote">
-          <span class="testimonial-mark" aria-hidden="true">&ldquo;</span>
-          <span lang="da">I am very happy with the result of the pedicure and the quality. During the treatment I felt comfortable, and Tetiana was communicating well and professionally.</span>
-          <span lang="en">I am very happy with the result of the pedicure and the quality. During the treatment I felt comfortable, and Tetiana was communicating well and professionally.</span>
-          <span lang="uk">Я дуже задоволена результатом педикюру та його якістю. Під час процедури мені було комфортно, а Тетяна спілкувалася професійно та приємно.</span>
-        </blockquote>
-        <p class="testimonial-author" lang="da">Emma K. <span class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></p>
-        <p class="testimonial-author" lang="en">Emma H. <span class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></p>
-        <p class="testimonial-author" lang="uk">Emma H. <span class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></p>
-      </div>
-
-      <div class="testimonial">
-        <blockquote class="testimonial-quote">
-          <span class="testimonial-mark" aria-hidden="true">&ldquo;</span>
-          <span lang="da">Meget dygtig negletekniker.</span>
-          <span lang="en">Used to dread salon bills jumping at checkout, so seeing the exact flat price upfront was a huge relief. My cuticles weren't nicked once, and my gel still looks fresh after four weeks.</span>
-          <span lang="uk">Раніше боялася, що рахунок у салоні виявиться більшим, ніж очікувала. Побачити точну фіксовану ціну одразу — це велике полегшення. Кутикулу жодного разу не порізали, а гель виглядає свіжим навіть через чотири тижні.</span>
-        </blockquote>
-        <p class="testimonial-author" lang="da">Tina V. <span class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></p>
-        <p class="testimonial-author" lang="en">Sara L. <span class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></p>
-        <p class="testimonial-author" lang="uk">Sara L. <span class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></p>
-      </div>
-
-      <div class="testimonial">
-        <blockquote class="testimonial-quote">
-          <span class="testimonial-mark" aria-hidden="true">&ldquo;</span>
-          <span lang="da">God behandling af Tetiana.</span>
-          <span lang="en">I have sensitive skin and always worry about hygiene. Watching the sterile pouch open in front of me and getting gentle, unhurried care made all the difference.</span>
-          <span lang="uk">У мене чутлива шкіра, і я завжди хвилююся через гігієну. Побачити, як стерильний пакет відкривається прямо переді мною, та отримати делікатний, неквапливий догляд — це змінило все.</span>
-        </blockquote>
-        <p class="testimonial-author" lang="da">Anne-Lise H. <span class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></p>
-        <p class="testimonial-author" lang="en">Nadia K. <span class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></p>
-        <p class="testimonial-author" lang="uk">Nadia K. <span class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></p>
-      </div>
-
-    </div>
-  </div>
-</section>
-
 <!-- FAQ -->
 <section class="faq-section">
   <div class="container">
@@ -1175,9 +1282,9 @@ blockquote { margin: 0; }
           <span lang="uk">Як стерилізуються інструменти?</span>
         </summary>
         <div class="faq-answer">
-          <span lang="da">Alle metalredskaber gennemgår 3 trin: kemisk desinfektion, ultralydskavitation og medicinsk autoklavering. Den forseglede pose åbnes foran dig. Alle file og buffere er til engangsbrug og kasseres efter hver klient.</span>
-          <span lang="en">Every metal instrument goes through 3 stages: chemical disinfection, ultrasonic cleaning, and medical-grade autoclaving. The sealed pouch is opened in front of you. All files and buffers are single-use and disposed of after each client.</span>
-          <span lang="uk">Кожен металевий інструмент проходить 3 етапи: хімічна дезінфекція, ультразвукове очищення та медичне автоклавування. Запечатаний пакет відкривається при вас. Усі пилки та бафи одноразові й утилізуються після кожного клієнта.</span>
+          <span lang="da">Alle metalredskaber gennemgår 3 trin: kemisk desinfektion, ultralydskavitation og tørsterilisering i MicroSTOP. Den forseglede pose åbnes foran dig. Alle file og buffere er til engangsbrug og kasseres efter hver klient.</span>
+          <span lang="en">Every metal instrument goes through 3 stages: chemical disinfection, ultrasonic cleaning, and dry-heat sterilization in a MicroSTOP unit. The sealed pouch is opened in front of you. All files and buffers are single-use and disposed of after each client.</span>
+          <span lang="uk">Кожен металевий інструмент проходить 3 етапи: хімічна дезінфекція, ультразвукове очищення та сухожарова стерилізація в MicroSTOP. Запечатаний пакет відкривається при вас. Усі пилки та бафи одноразові й утилізуються після кожного клієнта.</span>
         </div>
       </details>
 
@@ -1188,9 +1295,9 @@ blockquote { margin: 0; }
           <span lang="uk">Чи є приховані доплати?</span>
         </summary>
         <div class="faq-answer">
-          <span lang="da">Nej. Alle priser er faste og inkluderer forberedelse, neglebåndspleje og fjernelse af mit eget arbejde. Tilvalg som fransk design eller ombre er +50 kr. og vælges altid af dig inden booking.</span>
-          <span lang="en">No. All prices are flat rates that include prep, cuticle care, and removal of my prior work. Add-ons like French design or ombre are +50 kr. and always chosen by you before booking.</span>
-          <span lang="uk">Ні. Усі ціни фіксовані та включають підготовку, обробку кутикули та зняття попередньої роботи. Додаткові послуги (французький дизайн, омбре) +50 kr. і обираються вами при записі.</span>
+          <span lang="da">Nej. Alle priser er faste og inkluderer forberedelse, neglebåndspleje og fjernelse af mit eget arbejde. Gel fra en anden salon: +50 kr. Tilvalg som fransk design eller ombre er +50 kr. og vælges af dig inden booking.</span>
+          <span lang="en">No. All prices are flat rates that include prep, cuticle care, and removal of my prior work. Gel from another salon: +50 kr. Add-ons like French design or ombre are +50 kr. and chosen by you before booking.</span>
+          <span lang="uk">Ні. Усі ціни фіксовані та включають підготовку, обробку кутикули та зняття моєї попередньої роботи. Гель з іншого салону: +50 kr. Додаткові послуги (французький дизайн, омбре) +50 kr. і обираються вами при записі.</span>
         </div>
       </details>
 
@@ -1214,9 +1321,9 @@ blockquote { margin: 0; }
           <span lang="uk">Чи можу я скасувати або перенести запис?</span>
         </summary>
         <div class="faq-answer">
-          <span lang="da">Ja, gratis op til 24 timer før din tid. Brug linket i din bekræftelses-SMS eller -email.</span>
-          <span lang="en">Yes, free of charge up to 24 hours before your appointment. Use the link in your confirmation SMS or email.</span>
-          <span lang="uk">Так, безкоштовно щонайменше за 24 години до прийому. Скористайтеся посиланням у SMS або email підтвердження.</span>
+          <span lang="da">Ja, gratis op til 24 timer før din tid. Brug linket i din bekræftelses-email.</span>
+          <span lang="en">Yes, free of charge up to 24 hours before your appointment. Use the link in your confirmation email.</span>
+          <span lang="uk">Так, безкоштовно щонайменше за 24 години до прийому. Скористайтеся посиланням у email підтвердження.</span>
         </div>
       </details>
 
@@ -1246,7 +1353,7 @@ blockquote { margin: 0; }
     <p class="booking-sub" lang="da">Vælg behandling og ledig tid døgnet rundt med straksbekræftelse og automatisk email-påmindelse. Ændr eller aflys senest 24 timer før uden gebyr.</p>
     <p class="booking-sub" lang="en">Pick your service and open time slot 24/7 with instant confirmation and automated email reminders. Reschedule or cancel at least 24 hours ahead with no fee.</p>
     <p class="booking-sub" lang="uk">Оберіть послугу та вільний час цілодобово з миттєвим підтвердженням та автоматичним email-нагадуванням. Перенесіть або скасуйте щонайменше за 24 години без додаткової плати.</p>
-    <a class="cta" href="https://cal.com/zelenska-studio" target="_blank" rel="noopener">
+    <a class="cta" href="https://claude.ai/artifact/RHwBc5kHw8zLRT57wjbRCk" target="_blank" rel="noopener">
       <span lang="da">Book Online Nu</span>
       <span lang="en">Book Online Now</span>
       <span lang="uk">Записатися Онлайн</span>
@@ -1311,6 +1418,11 @@ blockquote { margin: 0; }
   </div>
 </section>
 
+<!-- Floating phone button -->
+<a class="float-phone" href="tel:+4591801228" aria-label="Ring til os / Call us">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1.003 1.003 0 011.01-.24c1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.1.31.03.66-.25 1.02l-2.2 2.2z"/></svg>
+</a>
+
 <!-- Footer -->
 <footer class="site-footer">
   <div class="container">
@@ -1343,5 +1455,24 @@ blockquote { margin: 0; }
       document.querySelectorAll('.price-cat').forEach(function(c) { c.classList.toggle('active', c.id === cat); });
     });
   });
+  // Video play on tap + auto-play on scroll
+  var vids = document.querySelectorAll('.ba-video');
+  vids.forEach(function(wrap) {
+    var v = wrap.querySelector('video');
+    wrap.addEventListener('click', function() {
+      if (v.paused) { v.play(); wrap.classList.add('playing'); }
+      else { v.pause(); wrap.classList.remove('playing'); }
+    });
+  });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries) {
+      entries.forEach(function(e) {
+        var v = e.target.querySelector('video');
+        if (e.isIntersecting) { v.play().catch(function(){}); e.target.classList.add('playing'); }
+        else { v.pause(); e.target.classList.remove('playing'); }
+      });
+    }, { threshold: 0.5 });
+    vids.forEach(function(w) { io.observe(w); });
+  }
 })();
 </script>

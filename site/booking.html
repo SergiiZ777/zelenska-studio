@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Book tid — Zelenska Studio</title>
+<meta name="description" content="Book din neglepleje-tid online hos Zelenska Studio i Lemvig. Vælg behandling og tid — nemt og hurtigt.">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap">
+<style>
+:root {
+  --bg: #ffffff;
+  --bg-alt: #faf7f3;
+  --gold: #C9A96C;
+  --gold-text: #886C28;
+  --gold-hover: #B39358;
+  --gold-faint: #F0E8D8;
+  --blush: #f5eded;
+  --ink: #2D2226;
+  --ink-mid: #5A4D50;
+  --mute: #897D7F;
+  --border: #E6DDD5;
+  --cta-fg: #2D2226;
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-body: 'DM Sans', 'Helvetica Neue', Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #191416;
+    --bg-alt: #211C1E;
+    --gold: #D9BC88;
+    --gold-text: #D9BC88;
+    --gold-hover: #E3CA9C;
+    --gold-faint: #2C2520;
+    --blush: #2A2025;
+    --ink: #EDE6E4;
+    --ink-mid: #B5A8AA;
+    --mute: #8F8385;
+    --border: #3D3335;
+    --cta-fg: #191416;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #191416;
+  --bg-alt: #211C1E;
+  --gold: #D9BC88;
+  --gold-text: #D9BC88;
+  --gold-hover: #E3CA9C;
+  --gold-faint: #2C2520;
+  --blush: #2A2025;
+  --ink: #EDE6E4;
+  --ink-mid: #B5A8AA;
+  --mute: #8F8385;
+  --border: #3D3335;
+  --cta-fg: #191416;
+  color-scheme: dark;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+*, *::before, *::after { box-sizing: border-box; }
+
+#page[data-lang="da"] [lang="en"],
+#page[data-lang="da"] [lang="uk"],
+#page[data-lang="en"] [lang="da"],
+#page[data-lang="en"] [lang="uk"],
+#page[data-lang="uk"] [lang="da"],
+#page[data-lang="uk"] [lang="en"] { display: none; }
+
+.booking-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.booking-header {
+  text-align: center;
+  padding: 32px max(16px, env(safe-area-inset-left, 0px)) 20px;
+  border-bottom: 1px solid var(--border);
+}
+.booking-header > a {
+  text-decoration: none;
+  color: var(--ink);
+}
+.booking-logo {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  margin: 0 0 4px;
+}
+.booking-logo span { color: var(--gold); }
+.booking-subtitle {
+  font-family: var(--font-display);
+  font-size: 18px;
+  color: var(--mute);
+  margin: 8px 0 0;
+  font-style: italic;
+}
+
+.lang-switch {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  margin: 14px 0 0;
+}
+.lang-switch button {
+  font-family: var(--font-body);
+  font-size: 12px;
+  padding: 4px 10px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: transparent;
+  color: var(--mute);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.lang-switch button.active {
+  background: var(--gold-faint);
+  color: var(--gold-text);
+  border-color: var(--gold);
+}
+
+.services-wrap {
+  max-width: 920px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 max(16px, env(safe-area-inset-left, 0px));
+  flex: 1;
+}
+
+.cat-nav {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 16px 0;
+  flex-wrap: wrap;
+}
+.cat-nav button {
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 500;
+  padding: 6px 14px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background: transparent;
+  color: var(--ink-mid);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.cat-nav button:hover { border-color: var(--gold); color: var(--ink); }
+.cat-nav button.active { background: var(--gold-faint); color: var(--gold-text); border-color: var(--gold); }
+
+.category-section { padding: 8px 0 24px; }
+.category-section[hidden] { display: none; }
+
+.cat-heading {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 400;
+  margin: 0 0 4px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.svc {
+  display: flex;
+  align-items: center;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--gold-faint);
+  gap: 12px;
+}
+.svc:last-child { border-bottom: none; }
+.svc-info { flex: 1; min-width: 0; }
+.svc-name {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 500;
+  margin: 0;
+}
+.svc-meta {
+  font-size: 13px;
+  color: var(--mute);
+  margin: 2px 0 0;
+}
+.svc-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+.svc-price {
+  font-family: var(--font-display);
+  font-size: 18px;
+  color: var(--gold-text);
+  white-space: nowrap;
+}
+.svc-book {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 500;
+  padding: 7px 16px;
+  background: var(--gold);
+  color: var(--cta-fg);
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+.svc-book:hover { background: var(--gold-hover); }
+
+.booking-footer {
+  text-align: center;
+  padding: 24px max(16px, env(safe-area-inset-left, 0px));
+  border-top: 1px solid var(--border);
+  margin-top: auto;
+}
+.footer-address {
+  font-size: 14px;
+  color: var(--mute);
+  margin: 0 0 6px;
+}
+.footer-back {
+  font-size: 14px;
+  color: var(--gold-text);
+  text-decoration: none;
+}
+.footer-back:hover { color: var(--gold); }
+
+@media (max-width: 600px) {
+  .svc { flex-wrap: wrap; }
+  .svc-right { width: 100%; justify-content: space-between; padding-top: 6px; }
+}
+</style>
+</head>
+<body>
+<div class="booking-page" id="page" data-lang="da">
+
+<header class="booking-header">
+  <a href="/">
+    <h1 class="booking-logo"><span>Z</span>elenska <span>S</span>tudio</h1>
+  </a>
+  <p class="booking-subtitle" lang="da">Book din tid online</p>
+  <p class="booking-subtitle" lang="en">Book your appointment online</p>
+  <p class="booking-subtitle" lang="uk">Запишіться онлайн</p>
+  <div class="lang-switch">
+    <button onclick="setLang('da')" class="active">DA</button>
+    <button onclick="setLang('en')">EN</button>
+    <button onclick="setLang('uk')">UA</button>
+  </div>
+</header>
+
+<div class="services-wrap">
+<nav class="cat-nav">
+  <button class="active" onclick="showCat('all', this)" lang="da">Alle</button>
+  <button class="active" onclick="showCat('all', this)" lang="en">All</button>
+  <button class="active" onclick="showCat('all', this)" lang="uk">Усі</button>
+  <button onclick="showCat('manicure', this)">Manicure</button>
+  <button onclick="showCat('pedicure', this)" lang="da">Pedicure</button>
+  <button onclick="showCat('pedicure', this)" lang="en">Pedicure</button>
+  <button onclick="showCat('pedicure', this)" lang="uk">Педикюр</button>
+  <button onclick="showCat('foot', this)" lang="da">Fodpleje</button>
+  <button onclick="showCat('foot', this)" lang="en">Foot care</button>
+  <button onclick="showCat('foot', this)" lang="uk">Догляд за стопами</button>
+  <button onclick="showCat('medical', this)" lang="da">Behandlinger</button>
+  <button onclick="showCat('medical', this)" lang="en">Treatments</button>
+  <button onclick="showCat('medical', this)" lang="uk">Лікування</button>
+  <button onclick="showCat('addon', this)" lang="da">Tilvalg</button>
+  <button onclick="showCat('addon', this)" lang="en">Add-ons</button>
+  <button onclick="showCat('addon', this)" lang="uk">Додатково</button>
+</nav>
+
+<!-- MANICURE -->
+<section class="category-section" data-cat="manicure">
+<h2 class="cat-heading" lang="da">Manicure</h2>
+<h2 class="cat-heading" lang="en">Manicure</h2>
+<h2 class="cat-heading" lang="uk">Манікюр</h2>
+
+<div class="svc">
+  <div class="svc-info">
+    <h3 class="svc-name" lang="da">Klassisk manicure</h3>
+    <h3 class="svc-name" lang="en">Classic manicure</h3>
+    <h3 class="svc-name" lang="uk">Класичний манікюр</h3>
+    <p class="svc-meta">30 min</p>
+  </div>
+  <div class="svc-right">
+    <span class="svc-price">300 kr.</span>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/klassisk-manicure" target="_blank" lang="da">Book tid</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/klassisk-manicure" target="_blank" lang="en">Book now</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/klassisk-manicure" target="_blank" lang="uk">Записатися</a>
+  </div>
+</div>
+
+<div class="svc">
+  <div class="svc-info">
+    <h3 class="svc-name" lang="da">Manicure med gellak</h3>
+    <h3 class="svc-name" lang="en">Manicure with gel polish</h3>
+    <h3 class="svc-name" lang="uk">Манікюр з гель-лаком</h3>
+    <p class="svc-meta">60 min</p>
+  </div>
+  <div class="svc-right">
+    <span class="svc-price">350 kr.</span>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/kompleks-manicure-gel" target="_blank" lang="da">Book tid</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/kompleks-manicure-gel" target="_blank" lang="en">Book now</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/kompleks-manicure-gel" target="_blank" lang="uk">Записатися</a>
+  </div>
+</div>
+
+<div class="svc">
+  <div class="svc-info">
+    <h3 class="svc-name" lang="da">Manicure med styrkelse (S)</h3>
+    <h3 class="svc-name" lang="en">Manicure with strengthening (S)</h3>
+    <h3 class="svc-name" lang="uk">Манікюр зі зміцненням (S)</h3>
+    <p class="svc-meta" lang="da">120 min · korte negle</p>
+    <p class="svc-meta" lang="en">120 min · short nails</p>
+    <p class="svc-meta" lang="uk">120 хв · короткі нігті</p>
+  </div>
+  <div class="svc-right">
+    <span class="svc-price">400 kr.</span>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/kompleks-manicure-styrkende-s" target="_blank" lang="da">Book tid</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/kompleks-manicure-styrkende-s" target="_blank" lang="en">Book now</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/kompleks-manicure-styrkende-s" target="_blank" lang="uk">Записатися</a>
+  </div>
+</div>
+
+<div class="svc">
+  <div class="svc-info">
+    <h3 class="svc-name" lang="da">Manicure med styrkelse (M, L)</h3>
+    <h3 class="svc-name" lang="en">Manicure with strengthening (M, L)</h3>
+    <h3 class="svc-name" lang="uk">Манікюр зі зміцненням (M, L)</h3>
+    <p class="svc-meta" lang="da">120 min · mellem/lange negle</p>
+    <p class="svc-meta" lang="en">120 min · medium/long nails</p>
+    <p class="svc-meta" lang="uk">120 хв · середні/довгі нігті</p>
+  </div>
+  <div class="svc-right">
+    <span class="svc-price">450 kr.</span>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/kompleks-manicure-styrkende-m-l" target="_blank" lang="da">Book tid</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/kompleks-manicure-styrkende-m-l" target="_blank" lang="en">Book now</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/kompleks-manicure-styrkende-m-l" target="_blank" lang="uk">Записатися</a>
+  </div>
+</div>
+
+<div class="svc">
+  <div class="svc-info">
+    <h3 class="svc-name" lang="da">Negleforlængelse</h3>
+    <h3 class="svc-name" lang="en">Nail extension</h3>
+    <h3 class="svc-name" lang="uk">Нарощування нігтів</h3>
+    <p class="svc-meta">150 min</p>
+  </div>
+  <div class="svc-right">
+    <span class="svc-price">fra 450 kr.</span>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/negleforlaengelse" target="_blank" lang="da">Book tid</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/negleforlaengelse" target="_blank" lang="en">Book now</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/negleforlaengelse" target="_blank" lang="uk">Записатися</a>
+  </div>
+</div>
+</section>
+
+<!-- PEDICURE -->
+<section class="category-section" data-cat="pedicure">
+<h2 class="cat-heading" lang="da">Pedicure</h2>
+<h2 class="cat-heading" lang="en">Pedicure</h2>
+<h2 class="cat-heading" lang="uk">Педикюр</h2>
+
+<div class="svc">
+  <div class="svc-info">
+    <h3 class="svc-name" lang="da">Klassisk pedicure</h3>
+    <h3 class="svc-name" lang="en">Classic pedicure</h3>
+    <h3 class="svc-name" lang="uk">Класичний педикюр</h3>
+    <p class="svc-meta" lang="da">30 min · uden lak</p>
+    <p class="svc-meta" lang="en">30 min · no polish</p>
+    <p class="svc-meta" lang="uk">30 хв · без покриття</p>
+  </div>
+  <div class="svc-right">
+    <span class="svc-price">300 kr.</span>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/klassisk-pedicure" target="_blank" lang="da">Book tid</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/klassisk-pedicure" target="_blank" lang="en">Book now</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/klassisk-pedicure" target="_blank" lang="uk">Записатися</a>
+  </div>
+</div>
+
+<div class="svc">
+  <div class="svc-info">
+    <h3 class="svc-name" lang="da">Pedicure med fodpleje</h3>
+    <h3 class="svc-name" lang="en">Pedicure with foot care</h3>
+    <h3 class="svc-name" lang="uk">Педикюр з доглядом за стопами</h3>
+    <p class="svc-meta" lang="da">60 min · tæer + fodpleje</p>
+    <p class="svc-meta" lang="en">60 min · toes + foot care</p>
+    <p class="svc-meta" lang="uk">60 хв · пальці + стопи</p>
+  </div>
+  <div class="svc-right">
+    <span class="svc-price">400 kr.</span>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/pedicure-fodpleje" target="_blank" lang="da">Book tid</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/pedicure-fodpleje" target="_blank" lang="en">Book now</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/pedicure-fodpleje" target="_blank" lang="uk">Записатися</a>
+  </div>
+</div>
+
+<div class="svc">
+  <div class="svc-info">
+    <h3 class="svc-name" lang="da">Pedicure med gellak</h3>
+    <h3 class="svc-name" lang="en">Pedicure with gel polish</h3>
+    <h3 class="svc-name" lang="uk">Педикюр з гель-лаком</h3>
+    <p class="svc-meta">120 min</p>
+  </div>
+  <div class="svc-right">
+    <span class="svc-price">400 kr.</span>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/pedicure-gel" target="_blank" lang="da">Book tid</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/pedicure-gel" target="_blank" lang="en">Book now</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/pedicure-gel" target="_blank" lang="uk">Записатися</a>
+  </div>
+</div>
+
+<div class="svc">
+  <div class="svc-info">
+    <h3 class="svc-name" lang="da">Fuld pedicure med gel og fodpleje</h3>
+    <h3 class="svc-name" lang="en">Full pedicure with gel &amp; foot care</h3>
+    <h3 class="svc-name" lang="uk">Повний педикюр з гелем та доглядом</h3>
+    <p class="svc-meta" lang="da">120 min · komplet</p>
+    <p class="svc-meta" lang="en">120 min · complete</p>
+    <p class="svc-meta" lang="uk">120 хв · повний</p>
+  </div>
+  <div class="svc-right">
+    <span class="svc-price">450 kr.</span>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/fuld-pedicure-gel" target="_blank" lang="da">Book tid</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/fuld-pedicure-gel" target="_blank" lang="en">Book now</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/fuld-pedicure-gel" target="_blank" lang="uk">Записатися</a>
+  </div>
+</div>
+</section>
+
+<!-- FOOT CARE -->
+<section class="category-section" data-cat="foot">
+<h2 class="cat-heading" lang="da">Fodpleje</h2>
+<h2 class="cat-heading" lang="en">Foot care</h2>
+<h2 class="cat-heading" lang="uk">Догляд за стопами</h2>
+
+<div class="svc">
+  <div class="svc-info">
+    <h3 class="svc-name" lang="da">Fodpleje</h3>
+    <h3 class="svc-name" lang="en">Foot care treatment</h3>
+    <h3 class="svc-name" lang="uk">Догляд за стопами</h3>
+    <p class="svc-meta">30 min</p>
+  </div>
+  <div class="svc-right">
+    <span class="svc-price">300 kr.</span>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/fodpleje" target="_blank" lang="da">Book tid</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/fodpleje" target="_blank" lang="en">Book now</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/fodpleje" target="_blank" lang="uk">Записатися</a>
+  </div>
+</div>
+
+<div class="svc">
+  <div class="svc-info">
+    <h3 class="svc-name" lang="da">Fjernelse af hård hud</h3>
+    <h3 class="svc-name" lang="en">Callus removal</h3>
+    <h3 class="svc-name" lang="uk">Видалення натоптишів</h3>
+    <p class="svc-meta">60 min</p>
+  </div>
+  <div class="svc-right">
+    <span class="svc-price">350 kr.</span>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/haard-hud-fjernelse" target="_blank" lang="da">Book tid</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/haard-hud-fjernelse" target="_blank" lang="en">Book now</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/haard-hud-fjernelse" target="_blank" lang="uk">Записатися</a>
+  </div>
+</div>
+</section>
+
+<!-- TREATMENTS -->
+<section class="category-section" data-cat="medical">
+<h2 class="cat-heading" lang="da">Behandlinger</h2>
+<h2 class="cat-heading" lang="en">Treatments</h2>
+<h2 class="cat-heading" lang="uk">Лікування</h2>
+
+<div class="svc">
+  <div class="svc-info">
+    <h3 class="svc-name" lang="da">Indgroet negl</h3>
+    <h3 class="svc-name" lang="en">Ingrown toenail care</h3>
+    <h3 class="svc-name" lang="uk">Врослий ніготь</h3>
+    <p class="svc-meta">60 min</p>
+  </div>
+  <div class="svc-right">
+    <span class="svc-price">fra 200 kr.</span>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/indgroet-negl" target="_blank" lang="da">Book tid</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/indgroet-negl" target="_blank" lang="en">Book now</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/indgroet-negl" target="_blank" lang="uk">Записатися</a>
+  </div>
+</div>
+
+<div class="svc">
+  <div class="svc-info">
+    <h3 class="svc-name" lang="da">Neglesvamp</h3>
+    <h3 class="svc-name" lang="en">Fungal nail care</h3>
+    <h3 class="svc-name" lang="uk">Грибок нігтів</h3>
+    <p class="svc-meta">60 min</p>
+  </div>
+  <div class="svc-right">
+    <span class="svc-price">450 kr.</span>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/svampe-negl" target="_blank" lang="da">Book tid</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/svampe-negl" target="_blank" lang="en">Book now</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/svampe-negl" target="_blank" lang="uk">Записатися</a>
+  </div>
+</div>
+
+<div class="svc">
+  <div class="svc-info">
+    <h3 class="svc-name" lang="da">Onykolyse</h3>
+    <h3 class="svc-name" lang="en">Onycholysis care</h3>
+    <h3 class="svc-name" lang="uk">Оніхолізис</h3>
+    <p class="svc-meta">60 min</p>
+  </div>
+  <div class="svc-right">
+    <span class="svc-price">100 kr.</span>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/onykolyse" target="_blank" lang="da">Book tid</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/onykolyse" target="_blank" lang="en">Book now</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/onykolyse" target="_blank" lang="uk">Записатися</a>
+  </div>
+</div>
+
+<div class="svc">
+  <div class="svc-info">
+    <h3 class="svc-name" lang="da">Vorte under foden</h3>
+    <h3 class="svc-name" lang="en">Plantar wart care</h3>
+    <h3 class="svc-name" lang="uk">Підошовна бородавка</h3>
+    <p class="svc-meta">30 min</p>
+  </div>
+  <div class="svc-right">
+    <span class="svc-price">350 kr.</span>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/plantar-vorte" target="_blank" lang="da">Book tid</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/plantar-vorte" target="_blank" lang="en">Book now</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/plantar-vorte" target="_blank" lang="uk">Записатися</a>
+  </div>
+</div>
+</section>
+
+<!-- ADD-ONS -->
+<section class="category-section" data-cat="addon">
+<h2 class="cat-heading" lang="da">Tilvalg</h2>
+<h2 class="cat-heading" lang="en">Add-ons</h2>
+<h2 class="cat-heading" lang="uk">Додатково</h2>
+
+<div class="svc">
+  <div class="svc-info">
+    <h3 class="svc-name" lang="da">Fjernelse af gel</h3>
+    <h3 class="svc-name" lang="en">Gel removal</h3>
+    <h3 class="svc-name" lang="uk">Зняття гелю</h3>
+    <p class="svc-meta">10 min</p>
+  </div>
+  <div class="svc-right">
+    <span class="svc-price">50 kr.</span>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/fjernelse-af-gel" target="_blank" lang="da">Book tid</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/fjernelse-af-gel" target="_blank" lang="en">Book now</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/fjernelse-af-gel" target="_blank" lang="uk">Записатися</a>
+  </div>
+</div>
+
+<div class="svc">
+  <div class="svc-info">
+    <h3 class="svc-name" lang="da">Fransk design</h3>
+    <h3 class="svc-name" lang="en">French design</h3>
+    <h3 class="svc-name" lang="uk">Французький дизайн</h3>
+    <p class="svc-meta">+30 min</p>
+  </div>
+  <div class="svc-right">
+    <span class="svc-price">+50 kr.</span>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/fransk-design" target="_blank" lang="da">Book tid</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/fransk-design" target="_blank" lang="en">Book now</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/fransk-design" target="_blank" lang="uk">Записатися</a>
+  </div>
+</div>
+
+<div class="svc">
+  <div class="svc-info">
+    <h3 class="svc-name" lang="da">Ombre / Babyboomer</h3>
+    <h3 class="svc-name" lang="en">Ombre / Babyboomer</h3>
+    <h3 class="svc-name" lang="uk">Омбре / Бебібумер</h3>
+    <p class="svc-meta">+30 min</p>
+  </div>
+  <div class="svc-right">
+    <span class="svc-price">+100 kr.</span>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/ombre-babyboomer" target="_blank" lang="da">Book tid</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/ombre-babyboomer" target="_blank" lang="en">Book now</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/ombre-babyboomer" target="_blank" lang="uk">Записатися</a>
+  </div>
+</div>
+
+<div class="svc">
+  <div class="svc-info">
+    <h3 class="svc-name" lang="da">Reparation af negl</h3>
+    <h3 class="svc-name" lang="en">Nail repair</h3>
+    <h3 class="svc-name" lang="uk">Ремонт нігтя</h3>
+    <p class="svc-meta">10 min</p>
+  </div>
+  <div class="svc-right">
+    <span class="svc-price">50 kr.</span>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/reparation-af-negl" target="_blank" lang="da">Book tid</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/reparation-af-negl" target="_blank" lang="en">Book now</a>
+    <a class="svc-book" href="https://cal.com/zelenska-studio/reparation-af-negl" target="_blank" lang="uk">Записатися</a>
+  </div>
+</div>
+</section>
+
+</div>
+
+<footer class="booking-footer">
+  <p class="footer-address">Elmegården 9, Nørre Nissum · Lemvig</p>
+  <a class="footer-back" href="/" lang="da">&larr; Tilbage til forsiden</a>
+  <a class="footer-back" href="/" lang="en">&larr; Back to homepage</a>
+  <a class="footer-back" href="/" lang="uk">&larr; На головну</a>
+</footer>
+
+</div>
+
+<script>
+function setLang(lang) {
+  var page = document.getElementById('page');
+  page.setAttribute('data-lang', lang);
+  document.querySelectorAll('.lang-switch button').forEach(function(b) {
+    b.classList.toggle('active', b.textContent.trim() === (lang === 'uk' ? 'UA' : lang.toUpperCase()));
+  });
+  showCat('all', document.querySelector('.cat-nav button'));
+  try { localStorage.setItem('zs-lang', lang); } catch(e) {}
+}
+
+function showCat(cat, btn) {
+  document.querySelectorAll('.category-section').forEach(function(s) {
+    s.hidden = cat !== 'all' && s.getAttribute('data-cat') !== cat;
+  });
+  var lang = document.getElementById('page').getAttribute('data-lang');
+  document.querySelectorAll('.cat-nav button').forEach(function(b) {
+    var bl = b.getAttribute('lang');
+    if (bl && bl !== lang) return;
+    b.classList.remove('active');
+  });
+  if (btn) btn.classList.add('active');
+}
+
+(function() {
+  try {
+    var saved = localStorage.getItem('zs-lang');
+    if (saved && ['da','en','uk'].indexOf(saved) !== -1) setLang(saved);
+  } catch(e) {}
+})();
+</script>
+</body>
+</html>
