@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privatlivspolitik — Zelenska Studio</title>
+<meta name="description" content="Privatlivspolitik for Zelenska Studio. Læs om hvordan vi behandler dine personoplysninger.">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap">
+<style>
+:root {
+  --bg: #ffffff;
+  --bg-alt: #faf7f3;
+  --gold: #C9A96C;
+  --gold-text: #886C28;
+  --gold-hover: #B39358;
+  --ink: #2D2226;
+  --ink-mid: #5A4D50;
+  --mute: #897D7F;
+  --border: #E6DDD5;
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-body: 'DM Sans', 'Helvetica Neue', Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #191416;
+    --bg-alt: #211C1E;
+    --gold: #D9BC88;
+    --gold-text: #D9BC88;
+    --gold-hover: #E3CA9C;
+    --ink: #EDE6E4;
+    --ink-mid: #B5A8AA;
+    --mute: #8F8385;
+    --border: #3D3335;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #191416;
+  --bg-alt: #211C1E;
+  --gold: #D9BC88;
+  --gold-text: #D9BC88;
+  --gold-hover: #E3CA9C;
+  --ink: #EDE6E4;
+  --ink-mid: #B5A8AA;
+  --mute: #8F8385;
+  --border: #3D3335;
+  color-scheme: dark;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; }
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.7;
+  font-size: 15px;
+}
+.container {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 max(16px, env(safe-area-inset-left, 0px));
+}
+header {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border);
+}
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.site-name {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--ink);
+  text-decoration: none;
+}
+.lang-switch {
+  display: flex;
+  gap: 4px;
+}
+.lang-btn {
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--mute);
+  padding: 4px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  font-family: var(--font-body);
+}
+.lang-btn.active {
+  background: var(--gold);
+  color: var(--bg);
+  border-color: var(--gold);
+}
+main {
+  padding: 48px 0 64px;
+}
+h1 {
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 400;
+  margin-bottom: 8px;
+}
+.updated {
+  color: var(--mute);
+  font-size: 13px;
+  margin-bottom: 36px;
+}
+h2 {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 400;
+  margin: 32px 0 8px;
+  color: var(--gold-text);
+}
+p, ul {
+  margin-bottom: 14px;
+  color: var(--ink-mid);
+}
+ul {
+  padding-left: 20px;
+}
+li {
+  margin-bottom: 6px;
+}
+a {
+  color: var(--gold-text);
+}
+a:hover {
+  color: var(--gold-hover);
+}
+strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 24px 0;
+  text-align: center;
+  font-size: 13px;
+  color: var(--mute);
+}
+.footer a {
+  color: var(--mute);
+  text-decoration: none;
+}
+.footer a:hover {
+  color: var(--gold-text);
+}
+[lang]:not([lang="da"]) { display: none; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <a href="/" class="site-name">Zelenska Studio</a>
+    <div class="lang-switch">
+      <button class="lang-btn active" onclick="setLang('da')">DA</button>
+      <button class="lang-btn" onclick="setLang('en')">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+
+    <h1 lang="da">Privatlivspolitik</h1>
+    <h1 lang="en">Privacy Policy</h1>
+    <p class="updated" lang="da">Sidst opdateret: 7. december 2026</p>
+    <p class="updated" lang="en">Last updated: 7 December 2026</p>
+
+    <!-- 1. Data controller -->
+    <h2 lang="da">1. Dataansvarlig</h2>
+    <h2 lang="en">1. Data Controller</h2>
+    <p lang="da">Zelenska Studio<br>Tetiana Zelenska<br>Elmegården 9, 7620 Lemvig<br>CVR: 44322242<br>Telefon: <a href="tel:+4591801228">+45 91 80 12 28</a></p>
+    <p lang="en">Zelenska Studio<br>Tetiana Zelenska<br>Elmegården 9, 7620 Lemvig, Denmark<br>CVR: 44322242<br>Phone: <a href="tel:+4591801228">+45 91 80 12 28</a></p>
+
+    <!-- 2. What we collect -->
+    <h2 lang="da">2. Hvilke oplysninger indsamler vi</h2>
+    <h2 lang="en">2. What Data We Collect</h2>
+    <p lang="da">Når du booker en tid hos os, indsamler vi:</p>
+    <p lang="en">When you book an appointment with us, we collect:</p>
+    <ul lang="da">
+      <li><strong>Navn</strong> — for at identificere dig ved din aftale</li>
+      <li><strong>E-mailadresse</strong> — til bookingbekræftelse og påmindelser</li>
+      <li><strong>Telefonnummer</strong> — til kontakt vedrørende din aftale</li>
+      <li><strong>Bookingdetaljer</strong> — valgt behandling, dato og tidspunkt</li>
+      <li><strong>Marketingsamtykke</strong> — kun hvis du selv vælger det ved booking</li>
+    </ul>
+    <ul lang="en">
+      <li><strong>Name</strong> — to identify you at your appointment</li>
+      <li><strong>Email address</strong> — for booking confirmation and reminders</li>
+      <li><strong>Phone number</strong> — to contact you about your appointment</li>
+      <li><strong>Booking details</strong> — chosen service, date and time</li>
+      <li><strong>Marketing consent</strong> — only if you opt in when booking</li>
+    </ul>
+    <p lang="da">Vi indsamler ikke betalingsoplysninger via hjemmesiden. Betaling sker kontant, via MobilePay eller bankoverførsel ved besøget.</p>
+    <p lang="en">We do not collect payment information through the website. Payment is made in person by cash, MobilePay or bank transfer.</p>
+
+    <!-- 3. Purpose and legal basis -->
+    <h2 lang="da">3. Formål og retsgrundlag</h2>
+    <h2 lang="en">3. Purpose and Legal Basis</h2>
+    <p lang="da">Vi behandler dine personoplysninger til følgende formål:</p>
+    <p lang="en">We process your personal data for the following purposes:</p>
+    <ul lang="da">
+      <li><strong>Booking og aftale</strong> — bekræftelse, påmindelser og ændringer af din tid (retsgrundlag: opfyldelse af aftale, GDPR art. 6(1)(b))</li>
+      <li><strong>Opfølgning</strong> — servicerelaterede beskeder efter din behandling (retsgrundlag: legitim interesse, GDPR art. 6(1)(f))</li>
+      <li><strong>Markedsføring</strong> — tilbud og nyheder, kun med dit samtykke (retsgrundlag: samtykke, GDPR art. 6(1)(a))</li>
+    </ul>
+    <ul lang="en">
+      <li><strong>Booking and appointment</strong> — confirmation, reminders and changes to your appointment (legal basis: performance of contract, GDPR Art. 6(1)(b))</li>
+      <li><strong>Follow-up</strong> — service-related messages after your treatment (legal basis: legitimate interest, GDPR Art. 6(1)(f))</li>
+      <li><strong>Marketing</strong> — offers and news, only with your consent (legal basis: consent, GDPR Art. 6(1)(a))</li>
+    </ul>
+
+    <!-- 4. Data processors -->
+    <h2 lang="da">4. Databehandlere</h2>
+    <h2 lang="en">4. Data Processors</h2>
+    <p lang="da">Vi bruger følgende tredjeparter til at behandle dine data:</p>
+    <p lang="en">We use the following third parties to process your data:</p>
+    <ul lang="da">
+      <li><strong>Cal.com</strong> — bookingplatform (servere i EU/USA)</li>
+      <li><strong>Google Calendar</strong> — kalendersynkronisering</li>
+      <li><strong>n8n / Hetzner</strong> — automatiserede påmindelser (servere i EU)</li>
+      <li><strong>Netlify</strong> — hjemmeside-hosting (servere i EU/USA)</li>
+    </ul>
+    <ul lang="en">
+      <li><strong>Cal.com</strong> — booking platform (servers in EU/USA)</li>
+      <li><strong>Google Calendar</strong> — calendar synchronization</li>
+      <li><strong>n8n / Hetzner</strong> — automated reminders (servers in EU)</li>
+      <li><strong>Netlify</strong> — website hosting (servers in EU/USA)</li>
+    </ul>
+    <p lang="da">Når data overføres til USA, sker det på grundlag af EU-US Data Privacy Framework eller standardkontraktbestemmelser.</p>
+    <p lang="en">When data is transferred to the USA, it is done on the basis of the EU-US Data Privacy Framework or standard contractual clauses.</p>
+
+    <!-- 5. Retention -->
+    <h2 lang="da">5. Opbevaring</h2>
+    <h2 lang="en">5. Data Retention</h2>
+    <p lang="da">Vi opbevarer dine bookingdata i op til 12 måneder efter din seneste aftale. Hvis du har givet samtykke til markedsføring, opbevarer vi dine kontaktoplysninger, indtil du trækker dit samtykke tilbage. Bogføringsrelevante oplysninger opbevares i 5 år jf. bogføringsloven.</p>
+    <p lang="en">We retain your booking data for up to 12 months after your most recent appointment. If you have consented to marketing, we keep your contact details until you withdraw your consent. Accounting-related information is kept for 5 years as required by Danish bookkeeping law.</p>
+
+    <!-- 6. Your rights -->
+    <h2 lang="da">6. Dine rettigheder</h2>
+    <h2 lang="en">6. Your Rights</h2>
+    <p lang="da">Du har ret til at:</p>
+    <p lang="en">You have the right to:</p>
+    <ul lang="da">
+      <li>Få indsigt i de oplysninger, vi har om dig</li>
+      <li>Få rettet forkerte oplysninger</li>
+      <li>Få slettet dine oplysninger</li>
+      <li>Trække dit samtykke til markedsføring tilbage</li>
+      <li>Få dine data udleveret (dataportabilitet)</li>
+      <li>Gøre indsigelse mod behandling baseret på legitim interesse</li>
+    </ul>
+    <ul lang="en">
+      <li>Access the information we hold about you</li>
+      <li>Have incorrect information corrected</li>
+      <li>Have your data deleted</li>
+      <li>Withdraw your consent to marketing</li>
+      <li>Receive your data in a portable format</li>
+      <li>Object to processing based on legitimate interest</li>
+    </ul>
+    <p lang="da">Kontakt os på <a href="tel:+4591801228">+45 91 80 12 28</a> for at udøve dine rettigheder.</p>
+    <p lang="en">Contact us at <a href="tel:+4591801228">+45 91 80 12 28</a> to exercise your rights.</p>
+
+    <!-- 7. Complaints -->
+    <h2 lang="da">7. Klager</h2>
+    <h2 lang="en">7. Complaints</h2>
+    <p lang="da">Du kan klage til Datatilsynet, hvis du mener, vi behandler dine oplysninger forkert:</p>
+    <p lang="en">You can file a complaint with the Danish Data Protection Agency if you believe we process your data incorrectly:</p>
+    <p lang="da">Datatilsynet<br>Carl Jacobsens Vej 35<br>2500 Valby<br><a href="https://www.datatilsynet.dk" target="_blank" rel="noopener">www.datatilsynet.dk</a></p>
+    <p lang="en">Danish Data Protection Agency (Datatilsynet)<br>Carl Jacobsens Vej 35<br>2500 Valby, Denmark<br><a href="https://www.datatilsynet.dk" target="_blank" rel="noopener">www.datatilsynet.dk</a></p>
+
+    <!-- 8. Cookies -->
+    <h2 lang="da">8. Cookies</h2>
+    <h2 lang="en">8. Cookies</h2>
+    <p lang="da">Denne hjemmeside bruger ingen cookies og indsamler ingen sporingsdata. Vi anvender ingen analyseværktøjer.</p>
+    <p lang="en">This website does not use cookies and does not collect any tracking data. We do not use analytics tools.</p>
+
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <a href="/">&larr; <span lang="da">Tilbage til forsiden</span><span lang="en">Back to homepage</span></a>
+  </div>
+</footer>
+
+<script>
+function setLang(lang) {
+  document.querySelectorAll('[lang]').forEach(el => {
+    if (el.tagName === 'HTML') return;
+    el.style.display = el.getAttribute('lang') === lang ? '' : 'none';
+  });
+  document.querySelectorAll('.lang-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.textContent.trim().toLowerCase() === lang);
+  });
+  try { localStorage.setItem('zs-lang', lang); } catch(e) {}
+}
+try {
+  const saved = localStorage.getItem('zs-lang');
+  if (saved && ['da','en'].includes(saved)) setLang(saved);
+} catch(e) {}
+</script>
+</body>
+</html>

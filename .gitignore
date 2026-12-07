@@ -1,1 +1,9 @@
 .DS_Store
+.claude/
+site/.netlify/
+studio/
+before after/
+*.zip
+*.docx
+*.mp4
+node_modules/

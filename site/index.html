@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Zelenska Studio</title>
+<title>Negle og fodpleje ved Lemvig | Zelenska Studio</title>
 <meta name="description" content="Professionel neglepleje i Lemvig. Privat hjemmestudio, én kunde ad gangen, steriliserede instrumenter og faste priser. Book online 24/7.">
 <meta property="og:title" content="Zelenska Studio — Neglepleje i Lemvig">
 <meta property="og:description" content="Privat hjemmestudio med professionel manicure, pedicure og fodpleje. Én kunde ad gangen, steriliserede instrumenter og faste priser. Book online.">
@@ -122,6 +122,23 @@ blockquote { margin: 0; }
   letter-spacing: 0.01em;
   color: var(--ink);
 }
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.nav-book {
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 7px 16px;
+  background: var(--gold);
+  color: var(--cta-fg);
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.15s;
+}
+.nav-book:hover { background: var(--gold-hover); }
 .lang-toggle {
   display: flex;
   gap: 2px;
@@ -736,7 +753,8 @@ blockquote { margin: 0; }
 }
 .studio-card img {
   width: 100%;
-  aspect-ratio: 1 / 1;
+  height: auto;
+  aspect-ratio: 3 / 4;
   object-fit: cover;
   display: block;
   transition: transform 0.3s;
@@ -798,12 +816,105 @@ blockquote { margin: 0; }
   .ba-videos { grid-template-columns: repeat(2, 1fr); }
   .ba-section,
   .studio-section { padding-block: 48px; }
+  .studio-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6px;
+  }
+  .studio-card {
+    border-radius: 8px;
+  }
+  .studio-card img {
+    aspect-ratio: 4 / 3;
+  }
+  .studio-caption {
+    font-size: 11px;
+    padding: 16px 8px 6px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0.01ms !important; }
 }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NailSalon",
+  "name": "Zelenska Studio",
+  "description": "Professionel neglepleje i Lemvig. Privat hjemmestudio med steriliserede instrumenter, skånsom e-file teknik og faste priser.",
+  "url": "https://zelenskastudio.dk",
+  "telephone": "+4591801228",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Elmegården 9",
+    "addressLocality": "Lemvig",
+    "postalCode": "7620",
+    "addressCountry": "DK"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 56.4934,
+    "longitude": 8.2873
+  },
+  "image": "https://zelenskastudio.dk/img/tetiana.png",
+  "priceRange": "300-500 DKK",
+  "currenciesAccepted": "DKK",
+  "paymentAccepted": "MobilePay, Cash, Bank transfer",
+  "areaServed": {
+    "@type": "City",
+    "name": "Lemvig"
+  },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Behandlinger",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Klassisk manicure",
+          "description": "Classic manicure without gel polish"
+        },
+        "price": "300",
+        "priceCurrency": "DKK"
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Kompleks manicure med gel",
+          "description": "Dry e-file manicure with gel polish"
+        },
+        "price": "350",
+        "priceCurrency": "DKK"
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Pedicure med gel",
+          "description": "Pedicure with gel polish"
+        },
+        "price": "400",
+        "priceCurrency": "DKK"
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Fodpleje",
+          "description": "Professional foot care treatment"
+        },
+        "price": "300",
+        "priceCurrency": "DKK"
+      }
+    ]
+  },
+  "sameAs": [
+    "https://cal.com/zelenska-studio"
+  ]
+}
+</script>
 </head>
 <body>
 <div id="page" data-lang="da">
@@ -812,10 +923,17 @@ blockquote { margin: 0; }
 <nav class="nav" aria-label="Main">
   <div class="container nav-inner">
     <span class="nav-logo">Zelenska Studio</span>
-    <div class="lang-toggle" role="radiogroup" aria-label="Language">
-      <button class="lang-btn active" data-set-lang="da" role="radio" aria-checked="true">DA</button>
-      <button class="lang-btn" data-set-lang="en" role="radio" aria-checked="false">EN</button>
-      <button class="lang-btn" data-set-lang="uk" role="radio" aria-checked="false">UA</button>
+    <div class="nav-right">
+      <a class="nav-book" href="/booking">
+        <span lang="da">Book</span>
+        <span lang="en">Book</span>
+        <span lang="uk">Запис</span>
+      </a>
+      <div class="lang-toggle" role="radiogroup" aria-label="Language">
+        <button class="lang-btn active" data-set-lang="da" role="radio" aria-checked="true">DA</button>
+        <button class="lang-btn" data-set-lang="en" role="radio" aria-checked="false">EN</button>
+        <button class="lang-btn" data-set-lang="uk" role="radio" aria-checked="false">UA</button>
+      </div>
     </div>
   </div>
 </nav>
@@ -1093,7 +1211,7 @@ blockquote { margin: 0; }
           <span class="price-row-name" lang="en">Ingrown toenail care</span>
           <span class="price-row-name" lang="uk">Лікування врослого нігтя</span>
           <span class="price-row-dur">60 min</span>
-          <span class="price-row-kr">fra 200 kr.</span>
+          <span class="price-row-kr">250 kr.</span>
         </a>
         <a class="price-row" href="https://cal.com/zelenska-studio/plantar-vorte" target="_blank" rel="noopener">
           <span class="price-row-name" lang="da">Behandling af vorte under foden</span>
@@ -1434,6 +1552,7 @@ blockquote { margin: 0; }
   <div class="container">
     <span class="footer-name">Zelenska Studio</span>
     <span>CVR 44322242, Elmegården 9, 7620 Lemvig</span>
+    <span> · <a href="/privacy" style="color:inherit">Privatlivspolitik</a></span>
   </div>
 </footer>
 
