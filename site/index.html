@@ -220,7 +220,18 @@ blockquote { margin: 0; }
   line-height: 1;
   user-select: none;
 }
-.hero-section h1 {
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  white-space: nowrap;
+  border: 0;
+}
+.hero-headline {
   font-family: var(--font-display);
   font-size: clamp(30px, 5vw, 46px);
   font-weight: 500;
@@ -228,7 +239,7 @@ blockquote { margin: 0; }
   margin: 0 0 24px;
   max-width: 640px;
   text-wrap: balance;
-  position: relative;
+  color: var(--ink);
 }
 .hero-sub {
   font-size: 17px;
@@ -1040,9 +1051,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- Hero -->
 <section class="hero-section">
   <div class="container">
-    <h1 lang="da">Negle og fodpleje ved Lemvig. Rolig tid, én kunde ad gangen.</h1>
-    <h1 lang="en">Nails and foot care near Lemvig. Unhurried time, one client at a time.</h1>
-    <h1 lang="uk">Манікюр і догляд за стопами біля Лемвіг. Спокійний час, один клієнт за раз.</h1>
+    <h1 class="sr-only">Neglesalon i Lemvig – manicure og pedicure</h1>
+    <p class="hero-headline" lang="da">Negle og fodpleje ved Lemvig. Rolig tid, én kunde ad gangen.</p>
+    <p class="hero-headline" lang="en">Nails and foot care near Lemvig. Unhurried time, one client at a time.</p>
+    <p class="hero-headline" lang="uk">Манікюр і догляд за стопами біля Лемвіг. Спокійний час, один клієнт за раз.</p>
     <p class="hero-sub" lang="da">Privat hjemmestudio med steriliserede instrumenter, skånsom e-file teknik og faste priser. Op til 5 ugers holdbarhed.</p>
     <p class="hero-sub" lang="en">Private home studio with sterilized instruments, gentle e-file technique and flat-rate pricing. Up to 5 weeks of wear.</p>
     <p class="hero-sub" lang="uk">Приватна домашня студія зі стерилізованими інструментами, делікатною апаратною технікою та фіксованими цінами. До 5 тижнів носіння.</p>
