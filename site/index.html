@@ -56,7 +56,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   --blush: #f5eded;
   --ink: #2D2226;
   --ink-mid: #5A4D50;
-  --mute: #897D7F;
+  --mute: #6B5F61;
   --border: #E6DDD5;
   --cta-fg: #2D2226;
   --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
@@ -73,7 +73,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     --blush: #2A2025;
     --ink: #EDE6E4;
     --ink-mid: #B5A8AA;
-    --mute: #8F8385;
+    --mute: #A99698;
     --border: #3D3335;
     --cta-fg: #191416;
     color-scheme: dark;
@@ -279,7 +279,7 @@ blockquote { margin: 0; }
   border-top: 2px solid var(--gold);
   padding-top: 18px;
 }
-.trust-item h3 {
+.trust-item h2 {
   font-family: var(--font-display);
   font-size: 20px;
   font-weight: 600;
@@ -509,7 +509,7 @@ blockquote { margin: 0; }
   transition: border-color 0.15s, background 0.15s, color 0.15s;
 }
 .price-tab:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
-.price-tab[aria-pressed="true"] {
+.price-tab[aria-selected="true"] {
   border-color: var(--gold);
   background: var(--blush);
   color: var(--ink);
@@ -1027,15 +1027,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <span lang="en">Book</span>
         <span lang="uk">Запис</span>
       </a>
-      <div class="lang-toggle" role="radiogroup" aria-label="Language">
-        <button class="lang-btn active" data-set-lang="da" role="radio" aria-checked="true">DA</button>
-        <button class="lang-btn" data-set-lang="en" role="radio" aria-checked="false">EN</button>
-        <button class="lang-btn" data-set-lang="uk" role="radio" aria-checked="false">UA</button>
+      <div class="lang-toggle" aria-label="Language">
+        <button class="lang-btn active" data-set-lang="da" aria-pressed="true">DA</button>
+        <button class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+        <button class="lang-btn" data-set-lang="uk" aria-pressed="false">UA</button>
       </div>
     </div>
   </div>
 </nav>
 
+<main>
 <!-- Hero -->
 <section class="hero-section">
   <div class="container">
@@ -1060,25 +1061,25 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="container">
     <div class="trust-grid">
       <div class="trust-item">
-        <h3 lang="da">3-Trins Sterilisering</h3>
-        <h3 lang="en">3-Stage Sterilization</h3>
-        <h3 lang="uk">3-Етапна Стерилізація</h3>
+        <h2 lang="da">3-Trins Sterilisering</h2>
+        <h2 lang="en">3-Stage Sterilization</h2>
+        <h2 lang="uk">3-Етапна Стерилізація</h2>
         <p lang="da">Alle metalredskaber gennemgår kemisk desinfektion, ultralydskavitation og tørsterilisering (MicroSTOP), åbnet foran dig. File og buffere er 100% til engangsbrug.</p>
         <p lang="en">Every metal instrument goes through chemical disinfection, ultrasonic cleaning, and dry-heat sterilization (MicroSTOP), opened in front of you. Files and buffers are 100% single-use.</p>
         <p lang="uk">Кожен металевий інструмент проходить хімічну дезінфекцію, ультразвукове очищення та сухожарову стерилізацію (MicroSTOP) — розпечатується при вас. Пилки та бафи 100% одноразові.</p>
       </div>
       <div class="trust-item">
-        <h3 lang="da">Skånsom E-File Teknik</h3>
-        <h3 lang="en">Gentle E-File Technique</h3>
-        <h3 lang="uk">Делікатна Апаратна Техніка</h3>
+        <h2 lang="da">Skånsom E-File Teknik</h2>
+        <h2 lang="en">Gentle E-File Technique</h2>
+        <h2 lang="uk">Делікатна Апаратна Техніка</h2>
         <p lang="da">Kontrolleret tør neglebåndspleje uden klipning, blødning eller udtynding af din naturnegl.</p>
         <p lang="en">Controlled dry cuticle care without clipping, bleeding, or thinning your natural nail plate.</p>
         <p lang="uk">Контрольований сухий догляд за кутикулою без обрізання, кровотечі та стоншення натуральної нігтьової пластини.</p>
       </div>
       <div class="trust-item">
-        <h3 lang="da">Fast Pris, Ingen Overraskelser</h3>
-        <h3 lang="en">Flat Pricing, No Surprises</h3>
-        <h3 lang="uk">Фіксована Ціна, Без Сюрпризів</h3>
+        <h2 lang="da">Fast Pris, Ingen Overraskelser</h2>
+        <h2 lang="en">Flat Pricing, No Surprises</h2>
+        <h2 lang="uk">Фіксована Ціна, Без Сюрпризів</h2>
         <p lang="da">Alle priser inkluderer forberedelse, neglebåndspleje og fjernelse af mit eget arbejde. Gel fra en anden salon: +50 kr. Tilvalg som design vælges inden booking.</p>
         <p lang="en">Every price includes prep, cuticle care, and removal of my prior work. Gel from another salon: +50 kr. Add-ons like design are chosen before booking.</p>
         <p lang="uk">Усі ціни включають підготовку, обробку кутикули та зняття моєї попередньої роботи. Гель з іншого салону: +50 kr. Додаткові послуги обираються при записі.</p>
@@ -1209,13 +1210,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <h2 class="section-heading" lang="uk">Прайс-лист</h2>
 
     <div class="price-tabs" role="tablist">
-      <button class="price-tab" role="tab" aria-pressed="true" data-pcat="pm">
+      <button class="price-tab" role="tab" aria-selected="true" data-pcat="pm">
         <span lang="da">Manicure</span><span lang="en">Manicure</span><span lang="uk">Манікюр</span>
       </button>
-      <button class="price-tab" role="tab" aria-pressed="false" data-pcat="pp">
+      <button class="price-tab" role="tab" aria-selected="false" data-pcat="pp">
         <span lang="da">Pedicure</span><span lang="en">Pedicure</span><span lang="uk">Педикюр</span>
       </button>
-      <button class="price-tab" role="tab" aria-pressed="false" data-pcat="pf">
+      <button class="price-tab" role="tab" aria-selected="false" data-pcat="pf">
         <span lang="da">Fodbehandling</span><span lang="en">Foot treatment</span><span lang="uk">Подологія</span>
       </button>
     </div>
@@ -1654,6 +1655,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
+</main>
+
 <!-- Floating phone button -->
 <a class="float-phone" href="tel:+4591801228" aria-label="Ring til os / Call us">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1.003 1.003 0 011.01-.24c1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.1.31.03.66-.25 1.02l-2.2 2.2z"/></svg>
@@ -1680,7 +1683,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       btns.forEach(function(b) {
         var isActive = b.getAttribute('data-set-lang') === lang;
         b.classList.toggle('active', isActive);
-        b.setAttribute('aria-checked', isActive ? 'true' : 'false');
+        b.setAttribute('aria-pressed', isActive ? 'true' : 'false');
       });
     });
   });
@@ -1688,7 +1691,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   ptabs.forEach(function(tab) {
     tab.addEventListener('click', function() {
       var cat = this.getAttribute('data-pcat');
-      ptabs.forEach(function(t) { t.setAttribute('aria-pressed', t.getAttribute('data-pcat') === cat ? 'true' : 'false'); });
+      ptabs.forEach(function(t) { t.setAttribute('aria-selected', t.getAttribute('data-pcat') === cat ? 'true' : 'false'); });
       document.querySelectorAll('.price-cat').forEach(function(c) { c.classList.toggle('active', c.id === cat); });
     });
   });
