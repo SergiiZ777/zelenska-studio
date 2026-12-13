@@ -1,2 +1,28 @@
 [build]
   publish = "site/"
+
+# Clean URLs: /manicure → /manicure.html etc.
+[[redirects]]
+  from = "/manicure"
+  to = "/manicure.html"
+  status = 200
+
+[[redirects]]
+  from = "/pedicure"
+  to = "/pedicure.html"
+  status = 200
+
+[[redirects]]
+  from = "/fodpleje"
+  to = "/fodpleje.html"
+  status = 200
+
+[[redirects]]
+  from = "/booking"
+  to = "/booking.html"
+  status = 200
+
+[[redirects]]
+  from = "/privacy"
+  to = "/privacy.html"
+  status = 200
