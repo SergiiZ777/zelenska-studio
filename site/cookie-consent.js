@@ -103,9 +103,9 @@
 
   function injectBanner() {
     var html = ''
-      + '<div id="zs-cookie-banner" style="display:none;position:fixed;bottom:0;left:0;right:0;z-index:9999;'
-      + 'background:var(--bg,#fff);border-top:1px solid var(--border,#E6DDD5);box-shadow:0 -4px 24px rgba(0,0,0,0.1);'
-      + 'padding:20px max(16px,env(safe-area-inset-left,0px)) calc(20px + env(safe-area-inset-bottom,0px));'
+      + '<div id="zs-cookie-banner" style="display:none;position:fixed;top:0;left:0;right:0;z-index:9999;'
+      + 'background:var(--bg,#fff);border-bottom:1px solid var(--border,#E6DDD5);box-shadow:0 4px 24px rgba(0,0,0,0.1);'
+      + 'padding:20px max(16px,env(safe-area-inset-left,0px));'
       + 'font-family:var(--font-body,sans-serif);font-size:14px;color:var(--ink,#2D2226);line-height:1.5">'
       + '<div style="max-width:920px;margin:0 auto">'
       + '<p style="margin:0 0 14px;font-size:14px;color:var(--ink-mid,#5A4D50)">'
@@ -151,7 +151,7 @@
       + '</div>'
       + '</div>';
 
-    var settingsLink = '<div id="zs-cookie-settings-link" style="position:fixed;bottom:calc(8px + env(safe-area-inset-bottom,0px));'
+    var settingsLink = '<div id="zs-cookie-settings-link" style="position:fixed;top:calc(8px + env(safe-area-inset-top,0px));'
       + 'left:calc(8px + env(safe-area-inset-left,0px));z-index:9998;display:none">'
       + '<button id="zs-reopen" aria-label="Cookie-indstillinger" style="'
       + 'background:var(--bg-alt,#faf7f3);border:1px solid var(--border,#E6DDD5);border-radius:50%;'
