@@ -277,6 +277,7 @@ body {
 }
 .footer-back:hover { color: var(--gold); }
 
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 @media (max-width: 600px) {
   .svc { flex-wrap: wrap; }
   .svc-right { width: 100%; justify-content: space-between; padding-top: 6px; }
@@ -292,7 +293,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <header class="booking-header">
   <a href="/">
-    <h1 class="booking-logo"><span>Z</span>elenska <span>S</span>tudio</h1>
+    <p class="booking-logo" aria-hidden="true"><span>Z</span>elenska <span>S</span>tudio</p>
+    <h1 class="sr-only">Book manicure, pedicure og fodpleje i Lemvig</h1>
   </a>
   <p class="booking-subtitle" lang="da">Book din tid online</p>
   <p class="booking-subtitle" lang="en">Book your appointment online</p>
