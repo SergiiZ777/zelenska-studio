@@ -120,7 +120,18 @@ header .container {
 main {
   padding: 48px 0 64px;
 }
-h1 {
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  white-space: nowrap;
+  border: 0;
+}
+.page-headline {
   font-family: var(--font-display);
   font-size: 32px;
   font-weight: 400;
@@ -194,8 +205,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <main>
   <div class="container">
 
-    <h1 lang="da">Privatlivspolitik</h1>
-    <h1 lang="en">Privacy Policy</h1>
+    <h1 class="sr-only">Privatlivspolitik</h1>
+    <p class="page-headline" lang="da">Privatlivspolitik</p>
+    <p class="page-headline" lang="en">Privacy Policy</p>
     <p class="updated" lang="da">Sidst opdateret: 13. december 2026</p>
     <p class="updated" lang="en">Last updated: 13 December 2026</p>
 
